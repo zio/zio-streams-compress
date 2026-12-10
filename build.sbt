@@ -7,7 +7,7 @@ val V = new {
   val snappy = "1.1.10.12"
   val zio = "2.1.27"
   val zioProcess = "0.8.1"
-  val zip4j = "2.11.6"
+  val zip4j = "2.12.0"
   val zstdJni = "1.5.7-29"
 }
 
