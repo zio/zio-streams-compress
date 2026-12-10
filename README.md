@@ -16,7 +16,7 @@ The `core` module holds the shared interfaces. Every codec and archive module in
 
 ```sbt
 // zio-streams-compress-core: Compressor, Decompressor, Archiver, Unarchiver and ArchiveEntry interfaces
-libraryDependencies += "dev.zio" %% "zio-streams-compress-core" % "3.0.1"
+libraryDependencies += "dev.zio" %% "zio-streams-compress-core" % "3.0.2"
 ```
 
 ## Modules
@@ -29,25 +29,25 @@ A codec compresses or decompresses one stream of bytes:
 
 ```sbt
 // zio-streams-compress-gzip: Gzip compressor and decompressor, built on the JDK
-libraryDependencies += "dev.zio" %% "zio-streams-compress-gzip" % "3.0.1"
+libraryDependencies += "dev.zio" %% "zio-streams-compress-gzip" % "3.0.2"
 
 // zio-streams-compress-zstd: Zstandard compressor and decompressor, built on zstd-jni (native)
-libraryDependencies += "dev.zio" %% "zio-streams-compress-zstd" % "3.0.1"
+libraryDependencies += "dev.zio" %% "zio-streams-compress-zstd" % "3.0.2"
 
 // zio-streams-compress-brotli: Brotli decompressor only, built on the pure-Java Brotli decoder
-libraryDependencies += "dev.zio" %% "zio-streams-compress-brotli" % "3.0.1"
+libraryDependencies += "dev.zio" %% "zio-streams-compress-brotli" % "3.0.2"
 
 // zio-streams-compress-brotli4j: Brotli compressor and decompressor, built on Brotli4J (native)
-libraryDependencies += "dev.zio" %% "zio-streams-compress-brotli4j" % "3.0.1"
+libraryDependencies += "dev.zio" %% "zio-streams-compress-brotli4j" % "3.0.2"
 
 // zio-streams-compress-bzip2: Bzip2 compressor and decompressor, built on Apache Commons Compress
-libraryDependencies += "dev.zio" %% "zio-streams-compress-bzip2" % "3.0.1"
+libraryDependencies += "dev.zio" %% "zio-streams-compress-bzip2" % "3.0.2"
 
 // zio-streams-compress-lz4: LZ4 frame compressor and decompressor, built on lz4-java
-libraryDependencies += "dev.zio" %% "zio-streams-compress-lz4" % "3.0.1"
+libraryDependencies += "dev.zio" %% "zio-streams-compress-lz4" % "3.0.2"
 
 // zio-streams-compress-snappy: Snappy compressor and decompressor (framed and basic formats; Hadoop format write-only), built on snappy-java
-libraryDependencies += "dev.zio" %% "zio-streams-compress-snappy" % "3.0.1"
+libraryDependencies += "dev.zio" %% "zio-streams-compress-snappy" % "3.0.2"
 ```
 
 Each codec has a reference page: [Gzip](docs/./reference-gzip.md), [Zstd](docs/./reference-zstd.md), [Brotli](docs/./reference-brotli.md), [Brotli4J](docs/./reference-brotli4j.md), [Bzip2](docs/./reference-bzip2.md), [LZ4](docs/./reference-lz4.md) and [Snappy](docs/./reference-snappy.md). [Choosing a Codec or Archive Format](docs/./choosing-a-codec.md) compares them.
@@ -58,13 +58,13 @@ An archive format bundles many named entries into one stream of bytes:
 
 ```sbt
 // zio-streams-compress-zip: ZIP archiver and unarchiver, built on the JDK; entry sizes may be unknown
-libraryDependencies += "dev.zio" %% "zio-streams-compress-zip" % "3.0.1"
+libraryDependencies += "dev.zio" %% "zio-streams-compress-zip" % "3.0.2"
 
 // zio-streams-compress-zip4j: ZIP archiver and unarchiver with password protection (ZIP standard and AES), built on Zip4J
-libraryDependencies += "dev.zio" %% "zio-streams-compress-zip4j" % "3.0.1"
+libraryDependencies += "dev.zio" %% "zio-streams-compress-zip4j" % "3.0.2"
 
 // zio-streams-compress-tar: Tar archiver and unarchiver, built on Apache Commons Compress
-libraryDependencies += "dev.zio" %% "zio-streams-compress-tar" % "3.0.1"
+libraryDependencies += "dev.zio" %% "zio-streams-compress-tar" % "3.0.2"
 ```
 
 Each archive format has a reference page: [Zip](docs/./reference-zip.md), [Zip4J](docs/./reference-zip4j.md) and [Tar](docs/./reference-tar.md).
