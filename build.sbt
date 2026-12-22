@@ -8,7 +8,7 @@ val V = new {
   val zio = "2.1.28"
   val zioProcess = "0.8.1"
   val zip4j = "2.12.0"
-  val zstdJni = "1.6.0-2"
+  val zstdJni = "1.6.0-3"
 }
 
 val _scala212 = "2.12.21"
